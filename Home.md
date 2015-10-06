@@ -8,4 +8,7 @@ Home owners can take advantage of these variable price structures by operating a
 At the moment, the word 'smart' is used to describe a device that has increased functionality compared to similar devices. Our 'smart' phones are smart because they can do more than a standard phone such as run apps, take videos, email and other functions that are not associated with a standard phone. Current 'smart' appliances may have remote control capability but in order for them to be truly smart they must be able to make decisions semi-autonomously. What if these appliances could decide to shift their operation to a different time because the current demand is too high? What if they could actually shift their operation mode in response to demand?  
 
 ## The Goal
-Modify existing appliances to be controlled via BeagleBone Black (BBB) in a research setting. VOLTTRON agents will control the appliances and allow demand/response possibilities to be studied.
+Modify existing appliances to be controlled via BeagleBone Black (BBB) in a research setting. VOLTTRON agents will control the appliances and allow demand/response possibilities to be studied.  
+  
+## Original VOLTTRON Project
+VOLTTRON is a distributed control system platform developed by Pacific Northwest National Labs (PNNL). They are responsible for the creating and developing the VOLTTRON platform. This project is focused on agents developed in VOLTTRON 2.0 used for a specific purpose. Much of the code and documentation you see here will be similar to what you would see on the VOLTTRON main page. This is no coincidence; many of their agents and documentation have been used as a reference. I recommend taking a look at their [page](https://github.com/VOLTTRON/volttron) to learn more about VOLTTRON.
