@@ -1,5 +1,5 @@
 # BBB-VOLTTRON
-### ******This is a work in progress and documentation may not always be current. If you have any questions feel free to contact me******
+### ******This is a work in progress and documentation may not always be current. If you have any questions feel free to contact me.******
 ## Welcome!
 The United States has an old, outdated, grid system that is not suitable for the future of power management. Two-way communication between houses (which demand power) and the utility company (which supplies is) is almost non-existent. Utility companies must respond to demand spikes when most people get home and turn on HVAC and home appliances for a few very high demand hours, and then when everyone goes to sleep they have to figure out what to do with excess power being produced. Many companies offer inclement pricing options to users where power at peak hours costs much more than other hours. Few companies offer real-time hourly pricing contracts where the price of power is adjusted every hour based on current demand.  
 
