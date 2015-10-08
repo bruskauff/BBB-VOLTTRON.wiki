@@ -33,7 +33,7 @@ Activate & set up VOLTTRON.
   
 `. env/bin/activate`  
   
-`volttron -l volttron.log -vv&'  
+`volttron -l volttron.log -vv&`  
 ### Install the agent
 Each agent has specific instructions and commands within their respective Install.txt files. They contain the commands to start volttron which should only be done once. DO NOT ACTIVATE AND SET UP VOLTTRON MORE THAN ONCE IF INSTALLING MULTIPLE AGENTS. They also contain three commands that will package, configure, and install their respective agent. An example of those three lines for Demand Agent are shown below:  
   
