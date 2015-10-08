@@ -1,0 +1,15 @@
+# Heat Pump Water Heater (HPWH)
+Water heaters are one of the main energy consumers in a household and they (along with HVAC systems) are one of the most flexible appliances when it comes to operation. A conceptual example. For example, imagine that demand for power spikes so high that the utility company is struggling to output enough power. If all of the water heaters were set to heat water 5 degrees cooler, demand for power would lower, black-outs/brown-outs would be prevented, and the owners of the water heaters would remain relatively unaffected in terms of comfort. Modifying a water heater for researching this control capability aligns with the goals of this project.  
+  
+Electric water heaters use resistance coils which heat up when a current is passed through them. These take a lot of power and are not very efficient. In contrast, heat pumps take a similar amount of power but are much more efficient. This project focuses on the modification of a hybrid heat pump water heater which contains a heat pump as well as electric heating elements.  
+  
+**What is a heat pump you may ask?** Your refrigerator is a heat pump, it takes energy from inside the fridge and moves it outside. If you turn a heat pump around to it takes heat from the surrounding room and puts it into a tank of water, you have a heat pump water heater. Heat pumps are much more efficient than heating elements because they are moving heat rather than creating it. However they are not as powerful which is why they are often combined with heating elements for when the demand for hot water becomes high.  
+## Water Heater Simulations
+A major convenience of the hybrid HPWH is that it can be run as a normal water heater once it has been modified. Simply forget about the existence of the heat pump in your controls and only use the electric heating elements and you have a water heater!  
+  
+**Why would we make it a regular water heater when a heat pump is more efficient?** We cannot assume that heat pumps will be readily available on the market in the soon or near future. Traditional bi-element water heaters are much cheaper than HPWHs so until it becomes affordable for everyone to own a HPWH it only makes sense to include traditional water heaters in research. Also, traditional water heaters work so simply. Any engineer will tell you simplicity + function = beauty.  
+  
+Separate agents were developed to operate the HPWH as bi-element electric water heater. Further documentation can be found on the Water Heater Agent pages.  
+  
+## HPWH Simulations
+If you thought the possible flexibility of a normal water heater in the earlier example was great imagine the flexibility when you add heat pump capabilities! Separate agents were developed for operating the HPWH will the heat pump and electric heating elements. Further documentation can be found on the HPWH Agent pages.
