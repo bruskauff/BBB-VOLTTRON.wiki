@@ -35,5 +35,5 @@ The publish interval affects how often the agent publishes it's mode of operatio
   
 `pub_int = <seconds>`
 ## Dependencies
-The utility agent requires the python modules **logging and sys**. These should already be included. In addition PyBBIO will need to be installed while VOLTTRON is active. If it is installed before VOLTTRON is running it will not be referenced. Instructions for installing it can be found [here.](https://github.com/graycatlabs/PyBBIO/wiki/Installing-PyBBIO)
+The utility agent requires the python modules **logging and sys**. These should already be included. In addition **PyBBIO** will need to be installed while VOLTTRON is active. If it is installed before VOLTTRON is running it will not be referenced. Instructions for installing it can be found [here.](https://github.com/graycatlabs/PyBBIO/wiki/Installing-PyBBIO)
 ## Future Possibilies
