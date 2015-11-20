@@ -16,12 +16,12 @@ The **settings.py** file is used to set the interval of measuring and publishing
   
 The temperature interval determines how often the agent records temperature while the publish temperature interval determines how often the agent publishes the temperature information.
   
-`temp_int = 0.2`
+`temp_int = 0.2`  
 `pub_temp_int = 5`  
   
 The power interval determines how often the agent records power while the publish power interval determines how often the agent publishes the power information.  
     
-`pow_int = 1`
+`pow_int = 1`  
 `pub_pow_int = 1`  
   
 Seconds is used to set how many seconds of data to include in the moving average. **Note that total samples in mvg avg = seconds * 1/temp_int**  
